@@ -1,0 +1,7 @@
+interface:
+  display_name: "Analyze Code In Detail"
+  short_description: "Generate inline teaching comments for complex codebases"
+  default_prompt: "Use $analyze-code-indetail to explain this codebase, add inline teaching comments, and clarify each important variable and function."
+
+policy:
+  allow_implicit_invocation: true
