@@ -48,3 +48,7 @@ You can use this repository in either of the following ways:
 ## Notes
 
 These skills are designed for teaching-heavy, collaboration-heavy workflows, especially when learning unfamiliar projects from real source files instead of isolated snippets.
+
+## License
+
+This repository is distributed under the MIT License. See [`LICENSE`](./LICENSE) for details.
